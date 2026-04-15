@@ -1,0 +1,1 @@
+import{_ as t}from"./_plugin-vue_export-helper-c27b6911.js";import{j as o,k as s,l as e}from"./runtime-core.esm-bundler-b93323a5.js";const _={},c={style:{"text-align":"center"}},n=e("h1",{style:{"font-size":"150px"}},"404",-1),r=e("h2",null,"未找到页面",-1),a=e("a",{href:"/"},"返回主页",-1),i=[n,r,a];function d(l,f){return o(),s("div",c,i)}const p=t(_,[["render",d]]);export{p as default};
